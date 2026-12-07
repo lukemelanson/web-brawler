@@ -1,0 +1,8 @@
+{
+  "name": "web-brawler",
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node server.js","test":"node --test","share":"cloudflared tunnel --url http://127.0.0.1:3000"},
+  "engines":{"node":">=22"},
+  "dependencies":{"ws":"^8.18.3"}
+}

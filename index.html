@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Brawler</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090b13;color:#eeeefa;font:14px system-ui;display:grid;min-height:100svh;place-items:center}
+main{width:min(94vw,1200px,154vh)}header,footer,section,span{display:flex;align-items:center;gap:10px}
+header,footer{justify-content:space-between;padding:20px 0;flex-wrap:wrap}
+h1{font:bold italic clamp(20px,3vw,36px) Arial;letter-spacing:-1.5px;margin:0}b{color:#b3ff55}
+i{display:inline-block;background:#b3ff55;width:7px;height:24px;transform:skew(-24deg);box-shadow:10px 0 #b3ff55;margin:0 18px 0 6px}
+button,kbd{color:white;background:#191d2b;border:1px solid #393d50;border-radius:6px;font:600 13px monospace;padding:7px 11px}
+button{cursor:pointer;background:#b3ff55;color:#111523;border:none;padding:12px 18px}button:hover{background:white}
+canvas{display:block;width:100%;border-radius:13px;box-shadow:0 0 0 1px #353449}
+footer{color:#aaaec3}section{gap:20px;flex-wrap:wrap}small,#status{font:600 12px monospace;letter-spacing:1px}
+@media(max-width:700px){header,footer{padding:10px 0}section{gap:8px}small{display:none}}
+</style>
+<main>
+<header><h1><i></i>WEB <b>BRAWLER</b></h1><section><span id="status">Connecting…</span><button id="invite">Copy invite link</button></section></header>
+<canvas width="1200" height="600" aria-label="Multiplayer saber arena"></canvas>
+<footer><section><span><kbd>A</kbd><kbd>D</kbd> Move</span><span><kbd>Space</kbd> Jump</span><span><kbd>J</kbd> Strike</span></section><small>01 &nbsp; / &nbsp; ECLIPSE RIDGE</small></footer>
+</main>
+<script type="module" src="/game.js"></script></html>
